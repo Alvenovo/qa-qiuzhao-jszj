@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 23:05",
+  "updated_at": "2026-12-17 18:48",
   "count": 139,
   "total_candidates": 237,
   "sources": [
@@ -102,7 +102,7 @@
       "name": "职位详情补全",
       "ok": true,
       "count": 3,
-      "detail": "尝试 23 个投递链接，耗时 205s"
+      "detail": "尝试 23 个投递链接，耗时 184s"
     },
     {
       "name": "同公司补JD",
