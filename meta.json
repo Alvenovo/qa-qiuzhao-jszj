@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 18:19",
+  "updated_at": "2026-12-19 17:53",
   "count": 138,
   "total_candidates": 237,
   "sources": [
@@ -102,7 +102,7 @@
       "name": "职位详情补全",
       "ok": true,
       "count": 3,
-      "detail": "尝试 23 个投递链接，耗时 172s"
+      "detail": "尝试 23 个投递链接，耗时 187s"
     },
     {
       "name": "同公司补JD",
@@ -116,9 +116,9 @@
   "salary_filled": 31,
   "jd_missing": 111,
   "stats": {
-    "open": 157,
+    "open": 156,
     "unknown": 5,
-    "expired": 75,
+    "expired": 76,
     "closed": 0,
     "new_today": 0,
     "excluded": 43
